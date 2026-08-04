@@ -1,0 +1,188 @@
+<!DOCTYPE SequelGUIProject>
+<SequelGUIProject>
+  <ProjectPart Title="" ID="SequelCircuit">
+    <!--Circuit Element Information-->
+    <CircuitElement X="-300.00" Y="330.00" ID="8" ElementType="r.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="R1"/>
+      <Property Type="ERotation" Name="Rotation" Value="1"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="r" Value="2" Index="2"/>
+      <EProperty Type="QString" Name="tc1" Value="0" Index="3"/>
+      <EProperty Type="QString" Name="tc2" Value="0" Index="4"/>
+      <EProperty Type="QString" Name="tmpr_r" Value="300.15" Index="5"/>
+      <EProperty Type="QString" Name="k_scale" Value="1" Index="6"/>
+      <EProperty Type="QString" Name="model_file" Value="none" Index="7"/>
+    </CircuitElement>
+    <CircuitElement X="0.00" Y="330.00" ID="9" ElementType="r.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="R3"/>
+      <Property Type="ERotation" Name="Rotation" Value="1"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="r" Value="4" Index="2"/>
+      <EProperty Type="QString" Name="tc1" Value="0" Index="3"/>
+      <EProperty Type="QString" Name="tc2" Value="0" Index="4"/>
+      <EProperty Type="QString" Name="tmpr_r" Value="300.15" Index="5"/>
+      <EProperty Type="QString" Name="k_scale" Value="1" Index="6"/>
+      <EProperty Type="QString" Name="model_file" Value="none" Index="7"/>
+    </CircuitElement>
+    <CircuitElement X="-150.00" Y="180.00" ID="10" ElementType="r.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="R2"/>
+      <Property Type="ERotation" Name="Rotation" Value="0"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="r" Value="10" Index="2"/>
+      <EProperty Type="QString" Name="tc1" Value="0" Index="3"/>
+      <EProperty Type="QString" Name="tc2" Value="0" Index="4"/>
+      <EProperty Type="QString" Name="tmpr_r" Value="300.15" Index="5"/>
+      <EProperty Type="QString" Name="k_scale" Value="1" Index="6"/>
+      <EProperty Type="QString" Name="model_file" Value="none" Index="7"/>
+    </CircuitElement>
+    <CircuitElement X="-390.00" Y="270.00" ID="11" ElementType="isrcdc.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="Is1"/>
+      <Property Type="ERotation" Name="Rotation" Value="0"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="idc" Value="2" Index="2"/>
+    </CircuitElement>
+    <CircuitElement X="100.00" Y="280.00" ID="12" ElementType="isrcdc.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="Is2"/>
+      <Property Type="ERotation" Name="Rotation" Value="2"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="idc" Value="7" Index="2"/>
+    </CircuitElement>
+    <CircuitElement X="-150.00" Y="240.00" ID="13" ElementType="vsrcdc.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="Vs1"/>
+      <Property Type="ERotation" Name="Rotation" Value="1"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <EProperty Type="QString" Name="vdc" Value="2" Index="2"/>
+      <EProperty Type="QString" Name="k_scale" Value="1" Index="3"/>
+      <EProperty Type="QString" Name="t_ramp_1" Value="0" Index="4"/>
+      <EProperty Type="QString" Name="t_ramp_2" Value="0" Index="5"/>
+    </CircuitElement>
+    <CircuitElement X="-250.00" Y="430.00" ID="14" ElementType="ground.ece" ModelName="">
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="Caption" Value="G"/>
+      <Property Type="ERotation" Name="Rotation" Value="0"/>
+      <Property Type="EFlip" Name="Flip" Value="0"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+    </CircuitElement>
+    <!--Circuit Node Information-->
+    <CircuitNode X="0" Y="0" Name="V1">
+      <ElementNode ElementID="8" Name="p"/>
+      <ElementNode ElementID="13" Name="n"/>
+      <ElementNode ElementID="11" Name="p"/>
+      <ElementNode ElementID="10" Name="p"/>
+      <Shape>
+        <ShapeElement X="-300" Y="310" Type="0"/>
+        <ShapeElement X="-300" Y="240" Type="1"/>
+        <ShapeElement X="-170" Y="240" Type="1"/>
+        <ShapeElement X="-390" Y="250" Type="0"/>
+        <ShapeElement X="-390" Y="240" Type="1"/>
+        <ShapeElement X="-300" Y="240" Type="1"/>
+        <ShapeElement X="-170" Y="180" Type="0"/>
+        <ShapeElement X="-300" Y="180" Type="1"/>
+        <ShapeElement X="-300" Y="240" Type="1"/>
+      </Shape>
+      <Property Type="QString" Name="NodeName" Value="V1"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+    </CircuitNode>
+    <CircuitNode X="0" Y="0" Name="V2">
+      <ElementNode ElementID="13" Name="p"/>
+      <ElementNode ElementID="9" Name="p"/>
+      <ElementNode ElementID="12" Name="n"/>
+      <ElementNode ElementID="10" Name="n"/>
+      <Shape>
+        <ShapeElement X="-130" Y="240" Type="0"/>
+        <ShapeElement X="0" Y="240" Type="1"/>
+        <ShapeElement X="0" Y="310" Type="1"/>
+        <ShapeElement X="0" Y="240" Type="0"/>
+        <ShapeElement X="100" Y="240" Type="1"/>
+        <ShapeElement X="100" Y="260" Type="1"/>
+        <ShapeElement X="-130" Y="180" Type="0"/>
+        <ShapeElement X="0" Y="180" Type="1"/>
+        <ShapeElement X="0" Y="240" Type="1"/>
+      </Shape>
+      <Property Type="QString" Name="NodeName" Value="V2"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+    </CircuitNode>
+    <CircuitNode X="0" Y="0" Name="e$13">
+      <ElementNode ElementID="12" Name="p"/>
+      <ElementNode ElementID="11" Name="n"/>
+      <ElementNode ElementID="8" Name="n"/>
+      <ElementNode ElementID="9" Name="n"/>
+      <ElementNode ElementID="14" Name="ground"/>
+      <Shape>
+        <ShapeElement X="100" Y="300" Type="0"/>
+        <ShapeElement X="100" Y="400" Type="1"/>
+        <ShapeElement X="-390" Y="400" Type="1"/>
+        <ShapeElement X="-390" Y="290" Type="1"/>
+        <ShapeElement X="-300" Y="350" Type="0"/>
+        <ShapeElement X="-300" Y="400" Type="1"/>
+        <ShapeElement X="0" Y="350" Type="0"/>
+        <ShapeElement X="0" Y="400" Type="1"/>
+        <ShapeElement X="-250" Y="430" Type="0"/>
+        <ShapeElement X="-250" Y="400" Type="1"/>
+      </Shape>
+      <Property Type="QString" Name="NodeName" Value="e$13"/>
+      <Property Type="QString" Name="objectName" Value=""/>
+    </CircuitNode>
+    <!--Global Variables Information-->
+    <!--Text boxes-->
+    <TextBox Width="80" FontSize="-1" X="-361.7614333602726" Y="274.2890214732784" Height="21" FontFamily="MS Shell Dlg 2" TextColor="#000000"><![CDATA[A]]></TextBox>
+    <TextBox Width="80" FontSize="-1" X="130.2988353816717" Y="283.3592568417939" Height="21" FontFamily="MS Shell Dlg 2" TextColor="#000000"><![CDATA[A]]></TextBox>
+    <TextBox Width="80" FontSize="-1" X="-150.8459486435843" Y="267.6351040311803" Height="21" FontFamily="MS Shell Dlg 2" TextColor="#000000"><![CDATA[V]]></TextBox>
+    <!--Element Property Text Boxes-->
+    <EPTextBox Width="21" FontSize="-1" X="-372.2675588421288" Y="274.1722427633048" Property="idc" Height="21" FontFamily="MS Shell Dlg 2" ElementIndex="3"/>
+    <EPTextBox Width="20" FontSize="-1" X="-371.1337794210643" Y="257.5284263682918" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="3"/>
+    <EPTextBox Width="21" FontSize="-1" X="-158.9966543420171" Y="151.3177202627464" Property="r" Height="21" FontFamily="MS Shell Dlg 2" ElementIndex="2"/>
+    <EPTextBox Width="18" FontSize="-1" X="-159" Y="191" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="2"/>
+    <EPTextBox Width="21" FontSize="-1" X="-160.6622057893561" Y="266.5033456579829" Property="vdc" Height="21" FontFamily="MS Shell Dlg 2" ElementIndex="5"/>
+    <EPTextBox Width="24" FontSize="-1" X="-162" Y="258" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="5"/>
+    <EPTextBox Width="21" FontSize="-1" X="-328.5167282899146" Y="328.503345657983" Property="r" Height="21" FontFamily="MS Shell Dlg 2" ElementIndex="0"/>
+    <EPTextBox Width="17" FontSize="-1" X="-288.2675588421288" Y="330" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="0"/>
+    <EPTextBox Width="21" FontSize="-1" X="-31.21739742151111" Y="329.0702353685151" Property="r" Height="22.70066913159656" FontFamily="MS Shell Dlg 2" ElementIndex="1"/>
+    <EPTextBox Width="18" FontSize="-1" X="13" Y="330" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="1"/>
+    <EPTextBox Width="21" FontSize="-1" X="116.8662205789356" Y="283.0384633422405" Property="idc" Height="21" FontFamily="MS Shell Dlg 2" ElementIndex="4"/>
+    <EPTextBox Width="21" FontSize="-1" X="118.5668897105322" Y="266.9615366577595" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="4"/>
+    <EPTextBox Width="10" FontSize="-1" X="-240.2357868158541" Y="432.5986617368068" Property="Caption" Height="19" FontFamily="MS Shell Dlg 2" ElementIndex="6"/>
+    <!--Global Param Text boxes-->
+  </ProjectPart>
+  <ProjectPart ID="OutputVariables">
+    <OutputVar Node="V1" Type="0" Name="V1" ACType="false"/>
+    <OutputVar Node="V2" Type="0" Name="V2" ACType="false"/>
+  </ProjectPart>
+  <ProjectPart ID="SolveBlockSet">
+    <SolveBlock>
+      <Property Type="SolveBlockType" Name="SolveBlockType" Value="0"/>
+      <Property Type="QString" Name="Comment" Value=""/>
+      <Property Type="QString" Name="objectName" Value=""/>
+      <Statement ID="output block">
+        <Property Type="QString" Name="FileName" Value="output.dat"/>
+        <Property Type="int" Name="LimitLines" Value="100000"/>
+        <Property Type="bool" Name="Append" Value="false"/>
+        <Property Type="bool" Name="Fourier" Value="false"/>
+        <Property Type="bool" Name="FreqHz" Value="true"/>
+        <Property Type="bool" Name="Nyquist" Value="false"/>
+        <Property Type="QString" Name="FixedInterval" Value=""/>
+        <Property Type="QString" Name="OutTStart" Value=""/>
+        <Property Type="QString" Name="OutTEnd" Value=""/>
+        <Property Type="QString" Name="NFourier" Value=""/>
+        <Property Type="QString" Name="DeltaPhase" Value=""/>
+        <Property Type="QString" Name="MinPhase" Value=""/>
+        <Property Type="QString" Name="MaxPhase" Value=""/>
+        <Property Type="QString" Name="objectName" Value=""/>
+        <EProperty Type="QStringList" Name="Output Variables" Value="V1, V2" Index="0"/>
+      </Statement>
+    </SolveBlock>
+  </ProjectPart>
+  <ProjectPart ID="ModelBlock"/>
+</SequelGUIProject>
